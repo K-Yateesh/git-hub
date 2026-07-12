@@ -1,0 +1,62 @@
+# My Project
+
+## 📌 Overview
+
+This project demonstrates basic Git operations including repository initialization, committing changes, branching, merging, and pushing to a remote repository.
+
+## 🚀 Features
+
+* Initialize a Git repository
+* Create and update a `README.md` file
+* Track changes using commits
+* Create and manage branches
+* Merge branches into the main branch
+* Push code to a remote repository
+
+## 🛠️ Technologies Used
+
+* Git (Version Control System)
+* Markdown (Documentation)
+
+## 📂 Project Structure
+
+```
+my-project/
+│── README.md
+│── new-feature.txt
+```
+
+## 🔄 Git Workflow Used
+
+1. Initialized a local repository using `git init`
+2. Created and committed the `README.md` file
+3. Updated the README with additional content
+4. Created a new branch: `feature/new-feature`
+5. Added a new file (`new-feature.txt`) in the branch
+6. Merged the branch back into `main`
+7. Pushed the project to a remote repository
+
+## 📜 Commit History (Example)
+
+```
+Initial commit: Add README with project description
+Update README with features section
+Add new-feature.txt in feature branch
+Merge branch 'feature/new-feature'
+```
+
+## 🌐 Repository Link
+
+Add your repository link here:
+
+```
+https://github.com/your-username/my-project
+```
+
+## 👨‍💻 Author
+
+* Your Name
+
+## 📄 License
+
+This project is for educational purposes only.
